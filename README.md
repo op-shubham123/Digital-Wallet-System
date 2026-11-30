@@ -168,7 +168,7 @@ git remote add origin https://github.com/YOUR_USERNAME/digital-wallet-system.git
 git push -u origin main
 ```
 
-## Resume bullets (only after you have run and verified the project)
+## Resume bullets
 
 - Built a full-stack simulated digital wallet using **React, FastAPI, MySQL, and JWT authentication**, supporting peer-to-peer transfers and transaction history.
 - Implemented **atomic balance updates, rollback handling, and idempotent requests** to prevent partial transfers, negative balances, and duplicate debits.
